@@ -130,6 +130,11 @@
     /* Reserve the scrollbar column even when body scroll is locked
        (modal / mobile menu), so the page behind never reflows. */
     scrollbar-gutter: stable;
+
+    /* Decorative layers (glows, rotated phone) must never widen the
+       layout viewport — otherwise the fixed navbar's hamburger lands
+       outside the visible screen on mobile. */
+    overflow-x: clip;
   }
 
   body {

@@ -48,24 +48,24 @@ export function Navbar() {
 
   return (
     <header className="fixed inset-x-0 top-0 z-50">
-      <div className="mx-auto flex max-w-7xl px-4 transition-all duration-300 sm:px-6">
+      <div className="mx-auto flex max-w-7xl px-3 transition-all duration-300 sm:px-6">
         {/* Pill sits above the mobile overlay so the toggle stays reachable */}
         <div
           className={cn(
-            "relative z-50 flex w-full items-center justify-between gap-6 rounded-2xl border px-4 py-3 transition-all duration-300 sm:px-5",
+            "relative z-50 flex w-full flex-nowrap items-center justify-between gap-3 rounded-2xl border px-4 py-2.5 transition-all duration-300 sm:gap-6 sm:py-3 sm:px-5",
             scrolled
               ? "mt-2 border-ink-950/8 bg-white/85 shadow-xl shadow-ink-950/8 backdrop-blur-xl sm:mt-3"
-              : "mt-4 border-ink-950/5 bg-white/60 backdrop-blur-md sm:mt-6",
+              : "mt-3 border-ink-950/5 bg-white/60 backdrop-blur-md sm:mt-6",
           )}
         >
-          <Link href="/" aria-label={`${site.name} — home`} className="flex items-center">
+          <Link href="/" aria-label={`${site.name} — home`} className="flex shrink-0 items-center">
             <Image
               src="/logo/logo.svg"
               alt={`${site.name} logo`}
               width={452}
               height={219}
               priority
-              className="h-14 w-auto sm:h-12"
+              className="h-[clamp(2.75rem,3.875rem-1.15vw,3.5rem)] w-auto"
             />
           </Link>
 
@@ -93,27 +93,36 @@ export function Navbar() {
           </nav>
 
           <div className="flex items-center gap-3">
-            <LinkButton href="/contact" size="md" className="hidden md:inline-flex">
-              Build Your Brand
+            {/* Compact label + padding on phones so CTA, logo and toggle
+               all fit; full label from sm up. */}
+            <LinkButton
+              href="/contact"
+              size="md"
+              className="max-sm:px-4 max-sm:text-[13px]"
+            >
+              <span className="max-sm:hidden">Build Your Brand</span>
+              <span className="hidden max-sm:inline">Let&apos;s Talk</span>
               <ArrowRight
                 className="size-4 transition-transform duration-200 group-hover/button:translate-x-0.5"
                 aria-hidden="true"
               />
             </LinkButton>
-            <button
-              type="button"
-              onClick={() => setOpen((v) => !v)}
-              aria-expanded={open}
-              aria-controls="mobile-menu"
-              aria-label={open ? "Close menu" : "Open menu"}
-              className="inline-flex size-11 cursor-pointer items-center justify-center rounded-xl border border-ink-950/10 text-ink-950 transition-colors duration-200 hover:bg-ink-950/5 lg:hidden"
-            >
-              {open ? (
-                <X className="size-5" aria-hidden="true" />
-              ) : (
-                <Menu className="size-5" aria-hidden="true" />
-              )}
-            </button>
+            <div className="lg:hidden">
+              <button
+                type="button"
+                onClick={() => setOpen((v) => !v)}
+                aria-expanded={open}
+                aria-controls="mobile-menu"
+                aria-label={open ? "Close menu" : "Open menu"}
+                className="inline-flex size-11 cursor-pointer items-center justify-center rounded-xl border border-ink-950/10 text-ink-950 transition-colors duration-200 hover:bg-ink-950/5"
+              >
+                {open ? (
+                  <X className="size-5" aria-hidden="true" />
+                ) : (
+                  <Menu className="size-5" aria-hidden="true" />
+                )}
+              </button>
+            </div>
           </div>
         </div>
       </div>

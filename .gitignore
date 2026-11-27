@@ -22,4 +22,4 @@ yarn-error.log*
 *.tsbuildinfo
 
 # generated poster drafts (final posters are committed)
-/scripts/.cache
+/scripts/.cache.screens/

@@ -38,7 +38,7 @@ export default function AboutPage() {
       />
 
       {/* Story */}
-      <section className="bg-porcelain py-24 lg:py-32">
+      <section className="overflow-hidden bg-porcelain py-24 lg:py-32">
         <Container>
           <div className="grid items-center gap-14 lg:grid-cols-[1.15fr_0.85fr] lg:gap-20">
             <div>

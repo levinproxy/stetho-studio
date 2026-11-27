@@ -17,7 +17,7 @@ export function WhatsAppFloat() {
       rel="noopener noreferrer"
       aria-label="Chat with Stetho Studio on WhatsApp"
       title="Chat on WhatsApp"
-      className="group fixed right-5 bottom-5 z-40 flex h-14 items-center rounded-full bg-whatsapp pl-[14px] pr-[15px] text-white shadow-2xl shadow-ink-950/40 ring-1 ring-white/25 transition-all duration-300 ease-out hover:pr-5 hover:shadow-black/50 active:scale-[0.97]"
+      className="group fixed right-5 bottom-5 z-40 flex h-14 items-center rounded-full bg-whatsapp px-4 text-white shadow-2xl shadow-ink-950/40 ring-1 ring-white/25 transition-all duration-300 ease-out hover:pr-5 hover:shadow-black/50 active:scale-[0.97]"
     >
       {/* icon with soft attention pulse */}
       <span className="relative flex size-6 items-center justify-center" aria-hidden="true">
