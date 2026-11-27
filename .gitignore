@@ -23,3 +23,6 @@ yarn-error.log*
 
 # generated poster drafts (final posters are committed)
 /scripts/.cache.screens/
+
+# local screenshots
+/.screens/
