@@ -12,7 +12,7 @@ export function Footer() {
   return (
     <footer className="border-t border-ink-950/8 bg-porcelain">
       <Container className="py-16 lg:py-20">
-        <div className="grid gap-12 lg:grid-cols-[1.5fr_1fr_1.2fr_1.3fr]">
+        <div className="grid gap-12 text-center sm:text-left lg:grid-cols-[1.5fr_1fr_1.2fr_1.3fr]">
           {/* Brand */}
           <div>
             <Link href="/" aria-label={`${site.name} — home`} className="inline-flex">
@@ -28,7 +28,7 @@ export function Footer() {
               A creative media and personal branding agency dedicated to healthcare
               professionals — helping doctors become visible, trusted, and heard.
             </p>
-            <ul className="mt-6 flex gap-3" aria-label="Social media">
+            <ul className="mt-6 flex justify-center gap-3 sm:justify-start" aria-label="Social media">
               {site.socials.map((social) => (
                 <li key={social.label}>
                   <a
@@ -88,7 +88,7 @@ export function Footer() {
             <h2 className="font-display text-xs font-semibold tracking-[0.28em] text-ink-400 uppercase">
               Contact
             </h2>
-            <ul className="mt-5 flex flex-col gap-3.5 text-sm text-ink-600">
+            <ul className="mt-5 flex flex-col items-center gap-3.5 text-sm text-ink-600 sm:items-start">
               <li className="flex items-start gap-3">
                 <MapPin className="mt-0.5 size-4 shrink-0 text-brand-600" aria-hidden="true" />
                 {site.contact.location}
