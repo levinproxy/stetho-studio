@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060814"/>
+      <stop offset="1" stop-color="#0d1226"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.35" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#1717f2" stop-opacity="0.5"/>
+      <stop offset="0.5" stop-color="#1717f2" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#1717f2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beamg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="barg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6e76ff"/>
+      <stop offset="1" stop-color="#1717f2" stop-opacity="0.15"/>
+    </linearGradient>
+    <radialGradient id="play" cx="0.35" cy="0.3" r="1">
+      <stop offset="0" stop-color="#2a2aff"/>
+      <stop offset="1" stop-color="#0000c0"/>
+    </radialGradient>
+    <linearGradient id="vig" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.55"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <rect width="900" height="1200" fill="url(#glow)"/>
+
+  <g transform="rotate(-28 495.00000000000006 504)">
+    <rect x="461.00000000000006" y="-696" width="68" height="2640" fill="url(#beamg)" opacity="0.5"/>
+    <rect x="547" y="-696" width="22" height="2640" fill="url(#beamg)" opacity="0.3"/>
+  </g>
+  <rect width="900" height="1200" fill="url(#vig)"/>
+
+  <!-- viewfinder corner brackets -->
+  <g stroke="#ffffff" stroke-opacity="0.3" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M 44 92 V 62 a 18 18 0 0 1 18 -18 H 92"/>
+    <path d="M 856 92 V 62 a 18 18 0 0 0 -18 -18 H 808"/>
+    <path d="M 44 1108 V 1138 a 18 18 0 0 0 18 18 H 92"/>
+    <path d="M 856 1108 V 1138 a 18 18 0 0 1 -18 18 H 808"/>
+  </g>
+
+  <!-- REC dot -->
+  <circle cx="76" cy="110" r="8" fill="#f70101"/>
+  <text x="94" y="117" font-family="ui-sans-serif, system-ui, sans-serif" font-size="19" font-weight="600" letter-spacing="6" fill="#ffffff" fill-opacity="0.65">REC</text>
+
+  <!-- play button -->
+  <circle cx="450" cy="552" r="116" fill="#1717f2" opacity="0.12"/>
+  <circle cx="450" cy="552" r="90" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" stroke-dasharray="2 8" fill="none"/>
+  <circle cx="450" cy="552" r="70" fill="url(#play)" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1.5"/>
+  <path d="M 434.6 528.2 V 575.8 L 479.4 552.0 Z" fill="#ffffff"/>
+
+  <!-- film grain -->
+  <rect width="900" height="1200" filter="url(#grain)" opacity="0.05"/>
+</svg>
